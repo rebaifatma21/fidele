@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FIDÈLE – Your customers. Your shop. Your reminders.</title>
+<meta name="claude:search" content="FIDÈLE is a prototype mini-CRM website for tiny shops. Add customers, see simple sales stats, and generate WhatsApp-style reminder messages checked against a demo catalogue by three simulated agents, in Tunisian dinars. Similar to a lightweight customer tracker or loyalty tool, in a blush and burgundy editorial look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fbf1ee;--ink:#3a0f1c;--mut:#7d5a60;--ac:#7a1f36;--onac:#fff;--card:#fff8f6;--line:#ecd3cd;--ok:#2e7d4f;--bad:#b3261e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c0e12;--ink:#f6e4e1;--mut:#c9a6ab;--ac:#e58ca0;--onac:#2a0d15;--card:#2a161c;--line:#47252e;--ok:#6fcf97;--bad:#ff8a80}}
+:root[data-theme="dark"]{--bg:#1c0e12;--ink:#f6e4e1;--mut:#c9a6ab;--ac:#e58ca0;--onac:#2a0d15;--card:#2a161c;--line:#47252e;--ok:#6fcf97;--bad:#ff8a80}
+*{box-sizing:border-box}html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.logo{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,4rem);margin:.3em 0}h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 .4em}h3{font-size:1.2rem;margin:.2em 0}
+h1 em,h2 em{color:var(--ac)}a{color:var(--ac)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;padding:.7rem 5vw}
+.logo{font-size:1.5rem;letter-spacing:.12em;color:var(--ac);text-decoration:none}
+nav{display:flex;gap:1rem;flex-wrap:wrap;flex:1}nav a{color:var(--ink);text-decoration:none;font-size:.92rem}nav a:hover{color:var(--ac)}
+.btn{background:var(--ac);color:var(--onac);border:0;border-radius:99px;padding:.7rem 1.4rem;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:none;color:var(--ac);border:1px solid var(--ac)}.btn.s{padding:.3rem .8rem;font-size:.85rem}
+section{padding:3.5rem 5vw;max-width:1100px;margin:auto}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:.1rem .8rem;font-size:.8rem;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem}
+.num{font-family:Georgia,serif;font-size:2rem;color:var(--ac)}
+.mut{color:var(--mut)}.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}th,td{text-align:left;padding:.5rem;border-bottom:1px solid var(--line)}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.55rem;width:100%}
+label{font-size:.85rem;color:var(--mut);display:block}
+.bar{height:10px;border-radius:9px;background:var(--ac);margin-top:.3rem}
+.chk{color:var(--ok)}.ko{color:var(--bad)}
+.flow{display:grid;gap:.4rem;text-align:center}.flow div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem}
+details{border-bottom:1px solid var(--line);padding:.6rem 0}summary{cursor:pointer;font-weight:600}
+footer{text-align:center;padding:2.5rem 5vw;border-top:1px solid var(--line);color:var(--mut)}
+.pm{background:var(--card);border-left:4px solid var(--ac);padding:.8rem 1rem;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#home">FIDÈLE</a>
+<nav><a href="#home">Home</a><a href="#dashboard">Dashboard</a><a href="#reminders">Reminders</a><a href="#catalogue">Catalogue</a><a href="#method">The 7 steps</a><a href="#about">About</a></nav>
+<a class="btn s" href="#reminders">Create a reminder</a>
+</header>
+
+<section id="home">
+<span class="tag">Prototype · Demo data</span>
+<h1>Your regulars, remembered. <em>Without the big software.</em></h1>
+<p class="mut" style="max-width:620px">FIDÈLE is a mini-CRM for tiny shops: simple customer tracking, WhatsApp-style reminders and clear sales stats. <strong>Your customers. Your shop. Your reminders.</strong></p>
+<p><a class="btn" href="#reminders">Try a reminder</a> <a class="btn o" href="#dashboard">See the dashboard</a></p>
+<h2 style="margin-top:2rem">How it works</h2>
+<div class="grid">
+<div class="card"><h3>1 · Add your customers</h3><p class="mut">Name, phone, what they bought and when.</p></div>
+<div class="card"><h3>2 · See what matters</h3><p class="mut">Revenue, average basket and who hasn’t returned.</p></div>
+<div class="card"><h3>3 · Send a smart reminder</h3><p class="mut">Three agents draft and check a message. You validate and send.</p></div>
+</div>
+</section>
+
+<section id="dashboard">
+<h2>Sales <em>dashboard</em></h2>
+<p class="mut">Your data stays in your browser. Demo customers are fictional.</p>
+<div class="grid" id="kpis"></div>
+<h3 style="margin-top:1.5rem">Revenue by product</h3>
+<div id="bars"></div>
+<h3 style="margin-top:1.5rem">Customers</h3>
+<div class="wrap"><table><thead><tr><th>Name</th><th>Last purchase</th><th>Paid</th><th>Days ago</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<h3 style="margin-top:1.5rem">Add a customer</h3>
+<div class="grid">
+<div><label for="cn">Name</label><input id="cn" placeholder="e.g. Salma M."></div>
+<div><label for="cp">Phone (with country code)</label><input id="cp" inputmode="tel" placeholder="21620000000"></div>
+<div><label for="ci">Product bought</label><select id="ci"></select></div>
+<div><label for="cd">Days since purchase</label><input id="cd" type="number" min="0" value="0"></div>
+</div>
+<p><button class="btn" id="add">Add customer</button> <span id="addmsg" class="mut"></span></p>
+</section>
+
+<section id="reminders">
+<h2>Create a <em>reminder</em></h2>
+<p class="mut">Pick a customer. Three agents plan, write and check the message. Nothing is sent until you validate it.</p>
+<div class="grid">
+<div><label for="rc">Customer</label><select id="rc"></select></div>
+<div><label for="rt">Tone</label><select id="rt"><option value="f">Friendly</option><option value="p">Polite</option></select></div>
+</div>
+<p><button class="btn" id="gen">Generate reminder</button></p>
+<div id="out"></div>
+</section>
+
+<section id="catalogue">
+<h2>Shop <em>catalogue</em></h2>
+<p class="mut">The reference the controller checks every price and stock claim against. Demo data, not real stock.</p>
+<div class="wrap"><table><thead><tr><th>Product</th><th>Price</th><th>In stock</th></tr></thead><tbody id="cat"></tbody></table></div>
+</section>
+
+<section id="method">
+<h2>From idea to design: the <em>7 steps</em></h2>
+<div class="grid">
+<div class="card"><h3>1 · Problem → idea</h3><p><b>Problem:</b> tiny shops forget to follow up with customers and can’t afford big CRM tools.<br><b>Target:</b> small independent shop owners.<br><b>Solution:</b> a simple CRM with smart reminders.<br><b>Name:</b> FIDÈLE (loyal), evoking customer loyalty.</p></div>
+<div class="card"><h3>2 · Features &amp; originality</h3><p>① Customer tracking and sales stats. ② Reminder drafts adapted to each customer’s history. ③ Check of prices, stock and wording before sending.<br><b>Originality:</b> messages rely on the shop’s real catalogue, with a control step and human validation, not just generic text.</p></div>
+<div class="card"><h3>3 · AI approach</h3><p><b>Multi-agents + RAG.</b> RAG supplies the catalogue and shop rules; three agents split planning, writing and control. A single agent stays possible if coordination adds little.</p></div>
+<div class="card"><h3>4 · Data &amp; tools</h3><p><b>Goal and tone:</b> user form.<br><b>Purchases:</b> customer list.<br><b>Prices and stock:</b> catalogue (RAG).<br><b>Model:</b> a language model (e.g. GPT or Gemini) to write. <b>Tools:</b> catalogue lookup, WhatsApp link.</p></div>
+<div class="card"><h3>5 · Workflow</h3><div class="flow"><div>Inputs: customer, tone</div>↓<div>Planner agent: picks the goal</div>↓<div>Writer agent: drafts the message</div>↓<div>Controller agent: checks vs catalogue</div>↓<div>Human validation → ready to send</div></div></div>
+<div class="card"><h3>6 · Concrete scenario</h3><p>A shop owner picks Amira, who bought a bag 3 days ago. The planner chooses a thank-you, the writer drafts it with the real price, the controller confirms it, and the owner validates and opens WhatsApp. Try it above.</p></div>
+<div class="card"><h3>7 · Constraints &amp; ethics</h3><p><b>Cost:</b> repeated model calls add up, so only regenerate what is needed.<br><b>Ethics:</b> a wrong price or invented offer misleads customers, so every claim is checked, gaps are flagged, and a human validates. Customer data is minimal and stays local here.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>About <em>FIDÈLE</em></h2>
+<p><b>Mission:</b> give tiny shops a simple, affordable way to remember and re-engage their customers.</p>
+<div class="grid">
+<div class="card"><h3>Agent 1 · Planner</h3><p class="mut">Reads the purchase date and chooses the goal: thanks, complementary offer or win-back.</p></div>
+<div class="card"><h3>Agent 2 · Writer</h3><p class="mut">Drafts the message using catalogue items and the chosen tone.</p></div>
+<div class="card"><h3>Agent 3 · Controller</h3><p class="mut">Checks prices and stock against the catalogue and sends the draft back if needed.</p></div>
+</div>
+<p class="pm" style="margin-top:1rem"><b>Transparency:</b> in this prototype the three agents are a rule-based local simulation. No external AI model runs. A language model and a real catalogue connection can replace it in a later version. Customers and prices are fictional demo data.</p>
+<h3 style="margin-top:1.5rem">Quick answers</h3>
+<details><summary>Is a message sent automatically?</summary><p class="mut">No. You always validate, then open WhatsApp yourself.</p></details>
+<details><summary>Where is my data stored?</summary><p class="mut">Only in your browser on this device, in this prototype.</p></details>
+</section>
+<footer><div class="logo">FIDÈLE</div>Remember every regular.<br><small>Social, legal and contact pages are not live in this prototype.</small></footer>
+
+<script>
+var CAT=[{n:"Leather tote bag",p:80,s:12},{n:"Silk scarf",p:35,s:0},{n:"Silver bracelet",p:45,s:8},{n:"Canvas sneakers",p:120,s:5},{n:"Linen shirt",p:65,s:20},{n:"Summer sandals",p:55,s:7}];
+var DAY=864e5,C=[];
+function seed(){var d=[["Amira B.","21620000001",0,3],["Sami K.","21620000002",3,45],["Leila T.","21620000003",2,12],["Yassine M.","21620000004",4,70],["Nour H.","21620000005",5,20]];return d.map(function(x){return{name:x[0],phone:x[1],item:x[2],paid:CAT[x[2]].p,t:Date.now()-x[3]*DAY}})}
+try{var raw=localStorage.getItem("fidele");C=raw?JSON.parse(raw):seed()}catch(e){C=seed()}
+function save(){try{localStorage.setItem("fidele",JSON.stringify(C))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function days(c){return Math.max(0,Math.round((Date.now()-c.t)/DAY))}
+function $(i){return document.getElementById(i)}
+function render(){
+var tot=C.reduce(function(a,c){return a+c.paid},0),late=C.filter(function(c){return days(c)>30}).length;
+$("kpis").innerHTML=[["Customers",C.length],["Revenue",tot+" DT"],["Average basket",C.length?Math.round(tot/C.length)+" DT":"0 DT"],["To win back (30+ days)",late]].map(function(k){return '<div class="card"><div class="num">'+k[1]+'</div><div class="mut">'+k[0]+'</div></div>'}).join("");
+var by={};C.forEach(function(c){by[c.item]=(by[c.item]||0)+c.paid});var mx=Math.max.apply(null,Object.values(by).concat([1]));
+$("bars").innerHTML=Object.keys(by).map(function(k){return '<div style="margin:.5rem 0"><span>'+esc(CAT[k].n)+'</span> <span class="mut">'+by[k]+' DT</span><div class="bar" style="width:'+Math.round(by[k]/mx*100)+'%"></div></div>'}).join("")||'<p class="mut">No sales yet.</p>';
+$("rows").innerHTML=C.map(function(c,i){return '<tr><td>'+esc(c.name)+'</td><td>'+esc(CAT[c.item].n)+'</td><td>'+c.paid+' DT</td><td>'+days(c)+'</td><td><button class="btn o s" data-i="'+i+'">Remind</button></td></tr>'}).join("");
+var v=$("rc").value;$("rc").innerHTML=C.map(function(c,i){return '<option value="'+i+'">'+esc(c.name)+'</option>'}).join("");if(v&&C[v])$("rc").value=v;
+}
+$("ci").innerHTML=CAT.map(function(c,i){return '<option value="'+i+'">'+esc(c.n)+' · '+c.p+' DT</option>'}).join("");
+$("cat").innerHTML=CAT.map(function(c){return '<tr><td>'+esc(c.n)+'</td><td>'+c.p+' DT</td><td>'+(c.s?c.s:'<span class="ko">Out of stock</span>')+'</td></tr>'}).join("");
+$("add").onclick=function(){var n=$("cn").value.trim(),p=$("cp").value.replace(/\D/g,"");
+if(!n||p.length<8){$("addmsg").textContent="Please enter a name and a valid phone number.";return}
+var it=+$("ci").value;C.push({name:n,phone:p,item:it,paid:CAT[it].p,t:Date.now()-(+$("cd").value||0)*DAY});save();render();$("cn").value="";$("cp").value="";$("addmsg").textContent="Customer added."};
+$("rows").onclick=function(e){var i=e.target.getAttribute("data-i");if(i!==null){$("rc").value=i;location.hash="reminders";$("gen").click()}};
+$("gen").onclick=function(){
+var c=C[+$("rc").value];if(!c){$("out").innerHTML='<p class="mut">Add a customer first.</p>';return}
+var d=days(c),A=CAT[c.item],polite=$("rt").value==="p",log=[],goal=d<=7?"thank":d<=30?"cross":"winback";
+log.push("Planner: last purchase "+d+" days ago → goal: "+({thank:"thank-you",cross:"complementary offer",winback:"win-back"}[goal]));
+var B=A,k=1,msg="",retry=false;
+while(true){
+ B=goal==="thank"?A:CAT[(c.item+k)%CAT.length];
+ var hi=polite?"Dear "+c.name+",":"Hello "+c.name+"!",end=polite?" We would be pleased to welcome you again.":" See you soon in the shop!";
+ if(goal==="thank")msg=hi+" Thank you for choosing our "+A.n+" ("+A.p+" DT)."+end;
+ else if(goal==="cross")msg=hi+" Since you bought the "+A.n+", you may like our "+B.n+" at "+B.p+" DT."+end;
+ else msg=hi+" It has been a while. Our "+B.n+" is available at "+B.p+" DT."+end;
+ if(B.s>0||goal==="thank")break;
+ log.push("Controller: "+B.n+" is out of stock → draft sent back to the Writer");retry=true;k++;if(k>CAT.length)break}
+var prices=(msg.match(/(\d+) DT/g)||[]).map(function(x){return parseInt(x)}),okP=prices.every(function(p){return p===A.p||p===B.p});
+var okS=goal==="thank"||B.s>0,okT=!/%|free|gratuit|promo/i.test(msg),okPh=c.phone.length>=8;
+log.push("Writer: draft ready"+(retry?" (revised)":""));
+var chk=[[okP,"Prices match the catalogue"],[okS,"Product in stock"],[okT,"No invented discount or offer"],[okPh,"Phone number looks valid"]];
+$("out").innerHTML='<div class="card"><h3>Agent log</h3><ol>'+log.map(function(l){return '<li>'+esc(l)+'</li>'}).join("")+'</ol><h3>Controller checks</h3><ul style="list-style:none;padding:0">'+chk.map(function(x){return '<li class="'+(x[0]?'chk':'ko')+'">'+(x[0]?"✓ ":"✗ ")+x[1]+'</li>'}).join("")+'</ul><label for="msg">Draft (edit if needed)</label><textarea id="msg" rows="4">'+esc(msg)+'</textarea><p><button class="btn" id="wa">Validate &amp; open WhatsApp</button> <button class="btn o" id="cp2">Copy</button></p><p class="mut" style="font-size:.85rem">Human validation required: nothing is sent unless you do it.</p></div>';
+$("wa").onclick=function(){if(!(okP&&okS&&okT&&okPh)){alert&&0;$("wa").textContent="Fix the flagged checks first";return}window.open("https://wa.me/"+c.phone+"?text="+encodeURIComponent($("msg").value),"_blank","noopener")};
+$("cp2").onclick=function(){try{navigator.clipboard.writeText($("msg").value);$("cp2").textContent="Copied"}catch(e){$("msg").select()}};
+};
+render();
+</script>
+</body>
+</html>
